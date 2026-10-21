@@ -24,6 +24,7 @@ You choose what happens on its own. Auto rules pick which PRs, issues and alerts
 
 ## Downloads
 
-Releases are on the [Releases page](https://github.com/drlholloway/fast-lane/releases). Current release: **0.1.0** (2026‑10‑21).
+Releases are on the [Releases page](https://github.com/drlholloway/fast-lane/releases). Current release: **0.1.1** (2026‑10‑21).
 
+- **0.1.1** fixes a crash when the terminal is resized with the rule form or a settings editor open.
 - **0.1.0** is the first release: watching repos, triggers, the inbox, auto rules with prompts, models, effort and pre-approved actions, worktrees from local checkouts, and the Rules and Settings tabs.
