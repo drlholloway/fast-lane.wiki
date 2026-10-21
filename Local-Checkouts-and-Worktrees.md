@@ -18,6 +18,8 @@ For a repo with a local checkout, each session gets a [git worktree](https://git
 2. It adds a worktree there, detached at the remote's default branch.
 3. Claude works in the worktree.
 
+![The start dialog shows where a session runs: a worktree of ~/Code/api](images/start-session.png)
+
 Only `fetch` and `worktree add` ever run in your checkout, so your working tree, current branch and uncommitted changes are never touched. Worktrees share your checkout's objects and branches, so nothing is downloaded again, and a branch Claude commits to is a branch in your repo, ready for you to look at.
 
 Because every session has its own folder, sessions on the same repo can run at the same time (up to `max_concurrent` overall).

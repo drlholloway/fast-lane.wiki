@@ -23,6 +23,21 @@ go test -race ./...
 
 The tests need `git` on your `PATH`; they create throwaway repositories to test worktrees. They never touch GitHub, your config, or your code folders. Claude Code is played by a stand-in.
 
+## Screenshots
+
+The images in this wiki are rendered from made-up data (a fictional `acme` organization), not from a real account, so they can be re-taken whenever the screens change. A test writes each screen, in color, as terminal output; [freeze](https://github.com/charmbracelet/freeze) turns them into images:
+
+```sh
+go install github.com/charmbracelet/freeze@latest
+FASTLANE_SCREENSHOTS=/tmp/shots go test ./internal/tui -run TestScreenshots
+cd /tmp/shots
+for f in *.ansi; do
+  freeze "$f" -o "${f%.ansi}.png" --window --padding 20 --margin 0 --border.radius 8 --font.size 14 --background "#171717" </dev/null
+done
+```
+
+The demo data and the list of screens are in [`internal/tui/screenshots_test.go`](https://github.com/drlholloway/fast-lane/blob/main/internal/tui/screenshots_test.go).
+
 ## Layout
 
 | Package | Role |

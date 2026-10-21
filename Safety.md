@@ -14,6 +14,8 @@ Fast Lane is built to be left running. These are the guardrails, and which of th
 
 Claude Code runs in `manual` permission mode by default. Only read-only tools are pre-approved for every session: `Read`, `Grep`, `Glob`, `git status/diff/log/show`, `gh pr view/diff/checks`, `gh issue view`, `gh run view/list`, and `gh api` reads (`--method GET`). Anything else, such as editing a file, running tests, pushing, or a `gh api` write, opens a permission dialog.
 
+![Submitting a review isn't pre-approved, so Claude asks first](images/permission.png)
+
 A rule's `allow` list pre-approves specific [actions](Auto-Rules#actions) for the sessions it governs, and nothing more. On the Settings tab you can change the permission mode, the pre-approved tools, and a per-session budget cap.
 
 ## Never in your checkout

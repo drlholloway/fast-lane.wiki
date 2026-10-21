@@ -10,6 +10,8 @@ Every open pull request, issue, Dependabot alert and code scanning alert on the 
 
 A `●` marks an item that's new or changed since you last acted on it, and a tag such as `[CI failed]` or `[changes requested]` says what changed (see [Triggers](Triggers)).
 
+![The Events tab](images/events.png)
+
 | Key | Does |
 | --- | --- |
 | `enter` | Start Claude on the item. You see its instructions first; edit them if you like and press `ctrl+s`. If a session is already working on it, jumps there instead. |
@@ -20,6 +22,8 @@ A `●` marks an item that's new or changed since you last acted on it, and a ta
 ## 2 Sessions
 
 Every Claude session, with its status, cost, and live transcript. Statuses: ◌ queued, ● preparing or running, ! needs you, ✓ done, ✗ failed, and stopped. The header above the transcript shows the repo, item, model and effort, and where it runs.
+
+![The Sessions tab: Claude fixing a CI failure, step by step](images/sessions.png)
 
 | Key | Does |
 | --- | --- |
@@ -33,6 +37,8 @@ Every Claude session, with its status, cost, and live transcript. Statuses: ◌ 
 ## 3 Repos
 
 Your repos, your starred repos and repos where you have open PRs. Flags show `auto` (auto-run on), `local` (a [local checkout](Local-Checkouts-and-Worktrees) was found), how many kinds are watched, ★ starred, how many of your PRs are open, and private or archived repos.
+
+![The Repos tab](images/repos.png)
 
 | Key | Does |
 | --- | --- |
@@ -48,6 +54,8 @@ Your repos, your starred repos and repos where you have open PRs. Flags show `au
 
 The [auto rules](Auto-Rules) for one scope at a time: Global, or one watched repo. Rows are in the order they're tried. The top lines show the inbox and, for a repo, its auto-run setting.
 
+![The Rules tab](images/rules.png)
+
 | Key | Does |
 | --- | --- |
 | `[` / `]` | Switch scope |
@@ -61,9 +69,13 @@ The [auto rules](Auto-Rules) for one scope at a time: Global, or one watched rep
 
 In the rule form, `↑/↓` or `tab` moves between fields, `←/→` changes kind, trigger, severity and effort, `space` toggles checkboxes and actions, `enter` on Prompt opens the prompt editor (`ctrl+r` there resets it to the default), and `ctrl+s` saves.
 
+![The rule form](images/rule-form.png)
+
 ## 5 Settings
 
 Prerequisite checks with fixes, every setting, and an About section with the version and links. See [Configuration](Configuration) for what each setting does.
+
+![The Settings tab](images/settings.png)
 
 | Key | Does |
 | --- | --- |
@@ -74,7 +86,11 @@ Prerequisite checks with fixes, every setting, and an About section with the ver
 
 **Permission** (Claude wants to run something that isn't pre-approved): `y` allow · `a` allow that kind of action for the rest of the session, when offered · `n` deny, then optionally tell Claude why · `s` view the session · `esc` decide later.
 
+![A permission dialog](images/permission.png)
+
 **Question** (Claude asks you to choose): `↑/↓` or number keys to choose · `space` to toggle when several answers are allowed · `enter` to answer · *Something else…* to type your own · `d` to decline · `esc` to decide later.
+
+![A question dialog](images/question.png)
 
 **Reply** (continue a finished session): type, `alt+enter` for a new line, `enter` to send.
 

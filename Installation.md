@@ -22,6 +22,8 @@ Fast Lane only reads its own config file (`~/.config/fast-lane/config.json`) and
 
 Start Fast Lane and press `5`. The Settings tab's **Prerequisites** section checks each of the above, plus that Fast Lane can read your notifications and write its folders, and says how to fix anything that's off. If something needs attention when Fast Lane starts, the status line at the bottom tells you.
 
+![The Settings tab: prerequisite checks with a fix for each problem, then every setting](images/settings.png)
+
 ## Options
 
 ```text

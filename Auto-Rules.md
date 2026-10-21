@@ -2,6 +2,8 @@
 
 Auto rules decide what Fast Lane does on its own: which items and [triggers](Triggers) start or resume a session, and with what instructions, model, effort and permissions. Edit them on the Rules tab (`4`), or by hand under `auto_rules` in `config.json` (hand edits apply when Fast Lane restarts).
 
+![The Rules tab: rules in the order they're tried, with their filters, actions, model, effort and prompt](images/rules.png)
+
 Rules also shape sessions you start yourself with `enter`, so a rule's prompt and permissions apply either way. Auto-run only decides whether the session starts without you.
 
 ## Keys
@@ -59,6 +61,8 @@ All set filters must match. List filters match when any entry does. Comparisons 
 Filters look at the item: who opened it, its labels. For a `commented` trigger on your own PR, `authors: ["you"]` means "comments on PRs I opened".
 
 ## What the session gets
+
+![Editing a rule: filters, allowed actions, model, effort and prompt](images/rule-form.png)
 
 | Field | Does |
 | --- | --- |

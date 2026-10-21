@@ -18,6 +18,8 @@ The inbox is on and runs Claude without asking. Nothing is pre-approved, so Clau
 - **Mention:** reads the thread and the code involved, drafts a reply (or a change, on your own PR), and asks before posting or pushing.
 - **Assignment:** fixes the issue on a new branch with a test and asks before pushing and opening the PR, or drafts questions if the issue is unclear.
 
+![After reviewing a PR it was asked to review, Claude asks how to submit the review](images/question.png)
+
 ## Letting Claude act on its own
 
 Add a rule for the trigger with an `allow` list:
