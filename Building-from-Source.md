@@ -56,9 +56,15 @@ The demo data and the list of screens are in [`internal/tui/screenshots_test.go`
 
 ## Releasing
 
-Tag the commit and push the tag; `go install …@latest` and the About section pick it up.
+Move the **Unreleased** section of [`CHANGELOG.md`](https://github.com/drlholloway/fast-lane/blob/main/CHANGELOG.md) under a new `## X.Y.Z — date` heading, commit, then tag that commit and push the tag:
 
 ```sh
 git tag -a v0.2.0 -m "Fast Lane v0.2.0"
 git push origin v0.2.0
 ```
+
+The release workflow runs the tests, builds macOS and Linux archives with the version baked in, and publishes a GitHub Release with those archives, a `SHA256SUMS` file, and that changelog section as its notes. `go install …@latest` and the About section pick up the new version too.
+
+## Contributing
+
+See [CONTRIBUTING.md](https://github.com/drlholloway/fast-lane/blob/main/CONTRIBUTING.md). CI builds, vets, checks `gofmt`, and runs the tests with the race detector on Linux and macOS for every push and pull request. Please report security problems privately, as [SECURITY.md](https://github.com/drlholloway/fast-lane/blob/main/SECURITY.md) describes.
