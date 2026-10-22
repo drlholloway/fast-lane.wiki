@@ -37,6 +37,7 @@ A rule for one of these keys can also filter, for example `"skip_bots": true`, o
 On the Rules tab or the Settings tab, `i` / `enter` on Inbox cycles through:
 
 - **on, auto-run** (default): runs Claude as above.
+- **full auto**: runs Claude hands-off; it reviews, replies and acts without asking. See [Full auto](Full-Auto).
 - **on, list only**: shows review requests, mentions and assignments on the Events tab for you to start.
 - **off**: doesn't read notifications.
 

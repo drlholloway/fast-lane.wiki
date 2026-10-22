@@ -36,14 +36,14 @@ Every Claude session, with its status, cost, and live transcript. Statuses: ◌ 
 
 ## 3 Repos
 
-Your repos, your starred repos and repos where you have open PRs. Flags show `auto` (auto-run on), `local` (a [local checkout](Local-Checkouts-and-Worktrees) was found), how many kinds are watched, ★ starred, how many of your PRs are open, and private or archived repos.
+Your repos, your starred repos and repos where you have open PRs. Flags show `auto` (auto-run on) or `FULL` ([full auto](Full-Auto)), `local` (a [local checkout](Local-Checkouts-and-Worktrees) was found), how many kinds are watched, ★ starred, how many of your PRs are open, and private or archived repos.
 
 ![The Repos tab](images/repos.png)
 
 | Key | Does |
 | --- | --- |
 | `space` | Watch or stop watching |
-| `a` | Turn auto-run on or off |
+| `a` | Cycle auto-run: off, on, [full auto](Full-Auto) |
 | `e` | Choose which kinds of activity to watch, and the local checkout to use |
 | `r` | Open the repo's rules on the Rules tab |
 | `f` | Show all, watched, mine, starred, or with my PRs |
@@ -64,8 +64,8 @@ The [auto rules](Auto-Rules) for one scope at a time: Global, or one watched rep
 | `d` | Delete the rule |
 | `J` / `K` | Move the rule down or up among rules for the same key |
 | `c` | Copy the global rules into this repo, to customize them |
-| `a` | Turn the repo's auto-run on or off |
-| `i` | Cycle the inbox: auto-run, list only, off |
+| `a` | Cycle the repo's auto-run: off, on, full auto |
+| `i` | Cycle the inbox: auto-run, full auto, list only, off |
 
 In the rule form, `↑/↓` or `tab` moves between fields, `←/→` changes kind, trigger, severity and effort, `space` toggles checkboxes and actions, `enter` on Prompt opens the prompt editor (`ctrl+r` there resets it to the default), and `ctrl+s` saves.
 

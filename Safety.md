@@ -18,6 +18,10 @@ Claude Code runs in `manual` permission mode by default. Only read-only tools ar
 
 A rule's `allow` list pre-approves specific [actions](Auto-Rules#actions) for the sessions it governs, and nothing more. On the Settings tab you can change the permission mode, the pre-approved tools, and a per-session budget cap.
 
+## Full auto
+
+[Full auto](Full-Auto) lifts the asking: Claude approves, merges, pushes and closes on its own judgment. It's off until you turn it on for a repo or the inbox. Even then, only a human may delete or transfer a repository, force-push or delete its default branch, delete or move tags and releases, rewrite history, or change rulesets. Fast Lane checks every command a full-auto session runs, adds GitHub rulesets that protect the default branch and tags, and warns if your login can delete repos.
+
 ## Never in your checkout
 
 Every session runs in its own git worktree of your checkout, or in a clone in the workspace. Your working tree, branch and uncommitted changes are never touched. See [Local checkouts and worktrees](Local-Checkouts-and-Worktrees).

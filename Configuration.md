@@ -77,6 +77,7 @@ A config with every setting, showing the defaults where there are any:
 | --- | --- | --- |
 | `inbox.enabled` | `true` | Read review requests, mentions and assignments from your notifications. |
 | `inbox.auto_run` | `true` | Run Claude on them without asking. See [Inbox](Inbox). |
+| `inbox.full_auto` | `false` | Run them in [full auto](Full-Auto). |
 
 ## Prompts and rules
 
@@ -92,6 +93,7 @@ Each watched repo has:
 | `full_name` | `owner/name` |
 | `events` | The kinds to watch: `pull_request`, `issue`, `dependabot_alert`, `code_scanning_alert`. |
 | `auto_run` | Whether its triggers run Claude without asking. Off for new repos. |
+| `full_auto` | Run every trigger in [full auto](Full-Auto). Implies `auto_run`. |
 | `local_path` | A checkout to make worktrees from, overriding the one found in `code_dirs`. |
 | `auto_rules` | Rules for this repo only. When set, they replace the global rules for it. |
 

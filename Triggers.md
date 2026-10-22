@@ -32,4 +32,6 @@ Every poll (every two minutes by default), Fast Lane compares each open item wit
 - Other repo triggers (`checks_failed`, `commented`, …) auto-run only when a rule names them, such as `pull_request:checks_failed`.
 - The personal triggers (`review_requested`, `mentioned`, `assigned`) follow the [inbox](Inbox) setting instead and auto-run even without a rule.
 
+- On a repo in [full auto](Full-Auto), every trigger runs, with its rule's prompt, model and effort when one matches.
+
 Changed items get a `●` and a tag on the Events tab either way, so you can act on them by hand.

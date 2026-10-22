@@ -6,6 +6,7 @@
 - [Triggers](Triggers)
 - [Auto rules](Auto-Rules)
 - [Inbox](Inbox)
+- [Full auto](Full-Auto)
 - [Local checkouts and worktrees](Local-Checkouts-and-Worktrees)
 - [Prompts](Prompts)
 - [Recipes](Recipes)

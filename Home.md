@@ -14,13 +14,14 @@ You choose what happens on its own. Auto rules pick which PRs, issues and alerts
 4. [Triggers](Triggers): the changes Fast Lane reacts to
 5. [Auto rules](Auto-Rules): what runs on its own, with which prompt, model and permissions
 6. [Inbox](Inbox): review requests, mentions and assignments on any repo
-7. [Local checkouts and worktrees](Local-Checkouts-and-Worktrees): how sessions get a working copy
-8. [Prompts](Prompts): the instructions Claude gets, and how to change them
-9. [Recipes](Recipes): ready-made rules for common workflows
-10. [Safety](Safety): what Claude can and can't do without you
-11. [Configuration](Configuration): every setting in `config.json`
-12. [Troubleshooting](Troubleshooting)
-13. [Building from source](Building-from-Source)
+7. [Full auto](Full-Auto): let Claude approve, merge and fix on its own judgment
+8. [Local checkouts and worktrees](Local-Checkouts-and-Worktrees): how sessions get a working copy
+9. [Prompts](Prompts): the instructions Claude gets, and how to change them
+10. [Recipes](Recipes): ready-made rules for common workflows
+11. [Safety](Safety): what Claude can and can't do without you
+12. [Configuration](Configuration): every setting in `config.json`
+13. [Troubleshooting](Troubleshooting)
+14. [Building from source](Building-from-Source)
 
 ## Downloads
 
