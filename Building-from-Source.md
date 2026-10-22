@@ -63,7 +63,7 @@ git tag -a v0.2.0 -m "Fast Lane v0.2.0"
 git push origin v0.2.0
 ```
 
-The release workflow runs the tests, builds macOS and Linux archives with the version baked in, and publishes a GitHub Release with those archives, a `SHA256SUMS` file, and that changelog section as its notes. `go install …@latest` and the About section pick up the new version too.
+The release workflow runs the tests, builds macOS and Linux archives with the version baked in, and publishes a GitHub Release with those archives, a `SHA256SUMS` file, and that changelog section as its notes. `go install …@latest` picks up the new version, and running copies of Fast Lane notice it within a day: they look for a newer release when they start and once a day after that. A build from a checkout counts as out of date when a release was published after its commit.
 
 ## Contributing
 

@@ -73,7 +73,7 @@ In the rule form, `↑/↓` or `tab` moves between fields, `←/→` changes kin
 
 ## 5 Settings
 
-Prerequisite checks with fixes, every setting, and an About section with the version and links. See [Configuration](Configuration) for what each setting does.
+Prerequisite checks with fixes, every setting, and an About section with the version and links. When a newer release of Fast Lane is out, the Version setting and a line above the key help at the bottom of every tab say so; `enter` on Version opens the release page. See [Configuration](Configuration) for what each setting does.
 
 ![The Settings tab](images/settings.png)
 
